@@ -1,4 +1,4 @@
-# GenCAD Fusion: Vision–Language CAD Sketch Completion (Weeks 6 → 11)
+# GenCAD Fusion: Vision–Language CAD Sketch Completion
 
 This project implements a **complete pipeline** for **CAD sketch completion** from **incomplete sketches** using **SketchGraphs** data. The core idea is to represent each CAD sketch in **two aligned modalities**:
 
